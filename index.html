@@ -1,0 +1,33 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Campus Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="chat-app">
+    <div class="chat-header">
+      <div class="header-title">
+        <img src="https://img.icons8.com/ios-filled/50/ffffff/robot-2.png" alt="Bot" class="bot-icon">
+        <h2>Smart Campus Assistant</h2>
+      </div>
+    </div>
+
+    <div class="chat-body" id="chat-body">
+      <div class="bot-message message">
+        Hello! I am your Smart Campus Assistant 🤖. Ask me about schedules, library, dining, or facilities.
+      </div>
+    </div>
+
+    <div class="chat-footer">
+      <input type="text" id="user-input" placeholder="Type your message..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
